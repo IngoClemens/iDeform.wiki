@@ -1,0 +1,1 @@
+When properly installed the main Maya menu contains a new menu item named **iDeform**. You can create and edit the deformers in a similar way you would with standard deformers in Maya.

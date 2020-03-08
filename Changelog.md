@@ -1,3 +1,6 @@
+**2.0.0 (2020-03-07) - Update**
+* Added support for Maya 2020.
+
 **2.0.0 (2018-11-10)**
 * Initial open source release.
 * The suite now only contains pre-compiled plug-ins for Maya versions 2016.5 and later.
